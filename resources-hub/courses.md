@@ -15,6 +15,7 @@
 | **Selenium WebDriver** | Coursera (audit) | Selenium automation basics | [coursera.org](https://www.coursera.org/) |
 | **Google IT Automation with Python** | Coursera | Python + automation fundamentals | [coursera.org](https://www.coursera.org/) |
 | **PortSwigger Web Security Academy** | PortSwigger | Security testing — free & excellent | [portswigger.net/web-security](https://portswigger.net/web-security) |
+| **GoodDeal** | Delta-QA | Cửa hàng demo miễn phí để luyện automation E2E, có test mẫu | [delta-qa.com/playground](https://delta-qa.com/playground/) |
 
 ---
 
